@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zenda | Sistema de ventas, inventario y comprobantes fiscales · JR Software Technology</title>
+  <meta name="description" content="Zenda es el sistema para colmados, ferreterías, tiendas de ropa y repuestos: punto de venta, inventario, fiado, caja, reportes y comprobantes fiscales NCF / e-NCF. Desarrollado por JR Software Technology.">
+  <meta name="theme-color" content="#041016">
+  <meta property="og:title" content="Zenda · Sistema para tu negocio">
+  <meta property="og:description" content="Punto de venta, inventario, fiado, caja, reportes y comprobantes fiscales desde la PC o el celular.">
+  <meta property="og:image" content="assets/media/zenda-comercial-poster.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo/jr-software-icono.svg">
+  <link rel="apple-touch-icon" href="assets/img/logo/jr-software-icono.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============ ENCABEZADO ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand" aria-label="JR Software Technology - Inicio">
+        <img src="assets/img/logo/jr-software-icono.svg" alt="" width="44" height="44">
+        <span class="brand__text"><span class="brand__name">JR SOFTWARE</span><span class="brand__sub">TECHNOLOGY</span></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="index.html" class="nav__link">Inicio</a>
+        <a href="index.html#servicios" class="nav__link">Servicios</a>
+        <a href="#modulos" class="nav__link">Módulos</a>
+        <a href="#preguntas" class="nav__link">Preguntas</a>
+        <a href="index.html#contacto" class="nav__link">Contacto</a>
+        <a href="#" class="btn btn--wa btn--sm nav__cta js-whatsapp-zenda" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Pide tu demo
+        </a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="page-hero">
+      <div class="hero__bg"><div class="glow glow--teal"></div><div class="glow glow--amber"></div></div>
+      <div class="container">
+        <span class="eyebrow">Zenda · Software para negocios</span>
+        <h1>Vende, controla y crece <span class="grad">sin libretas</span></h1>
+        <p class="hero__lead">Zenda reúne en una sola aplicación el punto de venta, el inventario, el fiado, la caja, los reportes y tus comprobantes fiscales. Funciona en la computadora y en el celular, con los datos en la nube.</p>
+        <div class="hero__actions">
+          <a href="#" class="btn btn--wa js-whatsapp-zenda" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Pide tu demostración
+          </a>
+          <a href="#modulos" class="btn btn--ghost">Ver módulos</a>
+        </div>
+        <div class="platforms">
+          <span class="chip">Windows</span><span class="chip">Android</span><span class="chip">iPhone</span><span class="chip">Mac</span><span class="chip">Datos en la nube</span>
+        </div>
+
+        <div class="video-frame reveal">
+          <video id="promoVideo" controls preload="none" playsinline
+                 data-src="assets/media/zenda-comercial.mp4"
+                 data-poster="assets/media/zenda-comercial-poster.jpg"
+                 data-src-vertical="assets/media/zenda-comercial-vertical.mp4"
+                 data-poster-vertical="assets/media/zenda-comercial-vertical-poster.jpg"
+                 poster="assets/media/zenda-comercial-poster.jpg">
+            <source src="assets/media/zenda-comercial.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PARA QUIÉN ============ -->
+    <div class="strip" aria-label="Tipos de negocio">
+      <p class="strip__label">Hecho para</p>
+      <div class="marquee" aria-hidden="true">
+        <span>Colmados</span><span>Ferreterías</span><span>Tiendas de ropa</span><span>Auto repuestos</span><span>Minimarkets</span><span>Farmacias</span><span>Librerías</span><span>Negocios de servicios</span>
+        <span>Colmados</span><span>Ferreterías</span><span>Tiendas de ropa</span><span>Auto repuestos</span><span>Minimarkets</span><span>Farmacias</span><span>Librerías</span><span>Negocios de servicios</span>
+      </div>
+    </div>
+
+    <!-- ============ DETALLE ============ -->
+    <section class="section">
+      <div class="container">
+        <div class="split">
+          <div class="reveal">
+            <span class="eyebrow">Punto de venta</span>
+            <h3>Factura en segundos</h3>
+            <p>Busca por nombre o escanea el código de barras, ajusta cantidades y descuentos, y cobra.</p>
+            <ul class="checklist">
+              <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>Efectivo con cálculo del cambio, tarjeta, transferencia o crédito.</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>Cotizaciones que luego se convierten en venta.</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>Atajos de teclado: <b>F2</b> buscar y <b>F12</b> cobrar.</span></li>
+            </ul>
+          </div>
+          <div class="split__media reveal">
+            <div class="shot"><img src="assets/img/zenda/03_checkout_d.png" alt="Cobro de una venta en Zenda" loading="lazy" width="2160" height="1350"></div>
+          </div>
+        </div>
+
+        <div class="split split--rev">
+          <div class="reveal">
+            <span class="eyebrow">Impresión</span>
+            <h3>Recibos en mini impresora Bluetooth</h3>
+            <p>Imprime en impresoras térmicas de 58 u 80 mm: recibos de venta, cotizaciones, abonos, estados de cuenta, cierres de caja y más. Siempre con una vista previa igual al papel.</p>
+            <ul class="checklist">
+              <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>Desde Android, Windows, iPhone o Mac.</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>Con los datos fiscales del comprobante en el recibo.</span></li>
+            </ul>
+          </div>
+          <div class="split__media reveal">
+            <div class="phones">
+              <div class="shot"><img src="assets/img/zenda/04_receipt.png" alt="Recibo de venta impreso por Zenda" loading="lazy" width="778" height="2022"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="split">
+          <div class="reveal">
+            <span class="eyebrow">Comprobantes fiscales</span>
+            <h3>Tus comprobantes fiscales en regla</h3>
+            <p>No dejes que una multa o un cierre de la DGII te tome por sorpresa. Zenda asigna y controla tus comprobantes en cada venta.</p>
+            <ul class="checklist">
+              <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>Secuencias NCF y e-NCF con fecha de vencimiento y aviso antes de agotarse.</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>Consumo, crédito fiscal, notas de crédito, compras y gastos menores.</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>Formatos <b>606, 607 y 608</b> listos en Excel.</span></li>
+            </ul>
+            <div class="notice">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16h.01"/></svg>
+              <span>El envío automático de los e-CF a la DGII mediante un proveedor autorizado está en desarrollo. Escríbenos para conocer cómo aplica a tu negocio.</span>
+            </div>
+          </div>
+          <div class="split__media reveal">
+            <div class="shot"><img src="assets/img/zenda/08_fiscal_docs_d.png" alt="Registro de comprobantes fiscales emitidos en Zenda" loading="lazy" width="2160" height="1350"></div>
+          </div>
+        </div>
+
+        <div class="split split--rev">
+          <div class="reveal">
+            <span class="eyebrow">En tu bolsillo</span>
+            <h3>Tu negocio desde el celular</h3>
+            <p>Revisa las ventas del día, la ganancia y lo que falta por reponer aunque no estés en el local. Varias cajas y equipos trabajan sobre la misma información.</p>
+            <ul class="checklist">
+              <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>Usuarios con rol de administrador o cajero.</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>Datos guardados en la nube.</span></li>
+            </ul>
+          </div>
+          <div class="split__media reveal">
+            <div class="phones">
+              <div class="shot"><img src="assets/img/zenda/01_dashboard_p.png" alt="Panel de inicio de Zenda en el celular" loading="lazy" width="1170" height="2532"></div>
+              <div class="shot"><img src="assets/img/zenda/09_reports_p.png" alt="Reportes de Zenda en el celular" loading="lazy" width="1170" height="2532"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MÓDULOS ============ -->
+    <section class="section section--alt" id="modulos">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Módulos</span>
+          <h2 class="section__title">Todo en un solo lugar</h2>
+          <p>Cada módulo trabaja con los demás: una venta descuenta el inventario, suma a la caja y aparece en los reportes.</p>
+        </div>
+        <div class="modules">
+          <article class="card reveal"><div class="card__icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 13l3-3 3 2 4-4"/></svg></div><h3>Inicio</h3><p>Ventas del día y del mes, utilidad, stock bajo, cuentas por cobrar y por pagar, y los productos más vendidos.</p></article>
+          <article class="card reveal"><div class="card__icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a1 1 0 0 0 1 .8h9.6a1 1 0 0 0 1-.8L21 7H6"/></svg></div><h3>Punto de venta</h3><p>Lector de código de barras, descuentos, varias formas de pago, recibos y cotizaciones.</p></article>
+          <article class="card reveal"><div class="card__icon"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></svg></div><h3>Ventas y devoluciones</h3><p>Historial, reimpresión, anulaciones y devoluciones parciales o totales que reponen el inventario.</p></article>
+          <article class="card reveal"><div class="card__icon"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h8M9 17h5"/></svg></div><h3>Comprobantes fiscales</h3><p>NCF / e-NCF, secuencias autorizadas, notas de crédito y formatos 606, 607 y 608.</p></article>
+          <article class="card reveal"><div class="card__icon"><svg viewBox="0 0 24 24"><path d="M21 8V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-2"/><path d="M15 12h6v4h-6a2 2 0 0 1 0-4z"/></svg></div><h3>Caja</h3><p>Apertura con fondo, entradas y salidas, gastos, arqueo y cierre con faltante o sobrante.</p></article>
+          <article class="card reveal"><div class="card__icon"><svg viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8M12 13v8"/></svg></div><h3>Productos e inventario</h3><p>Categorías, códigos, costo y precio, existencias, ajustes, kardex y carga masiva desde Excel.</p></article>
+          <article class="card reveal"><div class="card__icon"><svg viewBox="0 0 24 24"><rect x="1" y="6" width="14" height="11" rx="1"/><path d="M15 10h4l3 3v4h-7"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="19" r="2"/></svg></div><h3>Compras y proveedores</h3><p>Entrada de mercancía, último costo, cuentas por pagar, pagos y estado de cuenta.</p></article>
+          <article class="card reveal"><div class="card__icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M17 11h6M20 8v6"/></svg></div><h3>Clientes y fiado</h3><p>Límite de crédito, saldo, abonos, estado de cuenta e historial de compras.</p></article>
+          <article class="card reveal"><div class="card__icon"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Reportes y gastos</h3><p>Estado de resultados, ventas por producto, vendedor o forma de pago, y control de gastos.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PREGUNTAS ============ -->
+    <section class="section" id="preguntas">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Preguntas frecuentes</span>
+          <h2 class="section__title">Lo que más nos preguntan</h2>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary>¿En qué equipos funciona Zenda?</summary>
+            <p>En computadoras con Windows o Mac, y en celulares y tabletas Android o iPhone. Los datos están en la nube, así que varias cajas y equipos trabajan con la misma información.</p>
+          </details>
+          <details>
+            <summary>¿Qué impresora necesito?</summary>
+            <p>Una mini impresora térmica de 58 mm (también funciona con 80 mm). En Android y Windows sirven las Bluetooth comunes; en iPhone y Mac se necesita una impresora Bluetooth BLE. Te orientamos para elegir la correcta.</p>
+          </details>
+          <details>
+            <summary>¿Puedo cargar mis productos desde Excel?</summary>
+            <p>Sí. Zenda trae una plantilla para cargar productos desde Excel (.xlsx) o CSV, con una vista previa de los errores antes de importarlos.</p>
+          </details>
+          <details>
+            <summary>¿Zenda maneja los comprobantes fiscales?</summary>
+            <p>Sí: administra tus secuencias de NCF y e-NCF, las asigna en cada venta, emite notas de crédito y genera los formatos 606, 607 y 608. El envío automático de los e-CF a la DGII mediante un proveedor autorizado está en desarrollo; escríbenos y te explicamos cómo aplica a tu negocio.</p>
+          </details>
+          <details>
+            <summary>¿Mis empleados pueden usarlo sin ver todo?</summary>
+            <p>Sí. Los cajeros solo acceden al punto de venta, las ventas, la caja y los clientes. El administrador tiene acceso a todo.</p>
+          </details>
+          <details>
+            <summary>¿Cuánto cuesta?</summary>
+            <p>Depende de tu negocio y de cuántos equipos vas a usar. Escríbenos por WhatsApp, te hacemos una demostración y te damos el precio.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LLAMADO ============ -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2>¿Listo para <span class="grad">organizar tu negocio</span>?</h2>
+          <p>Escríbenos por WhatsApp y pide tu demostración de Zenda.</p>
+          <div class="hero__actions">
+            <a href="#" class="btn btn--wa js-whatsapp-zenda" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span class="js-phone-text">809-519-7898</span>
+            </a>
+            <a href="index.html#servicios" class="btn btn--ghost">Otros servicios</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIE ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="brand" aria-label="JR Software Technology">
+            <img src="assets/img/logo/jr-software-icono.svg" alt="" width="44" height="44">
+            <span class="brand__text"><span class="brand__name">JR SOFTWARE</span><span class="brand__sub">TECHNOLOGY</span></span>
+          </a>
+          <p>Zenda es desarrollado por JR Software Technology, creadores de software para negocios dominicanos.</p>
+        </div>
+        <div>
+          <h4>Servicios</h4>
+          <ul>
+            <li><a href="index.html#servicios">Desarrollo de software</a></li>
+            <li><a href="index.html#servicios">Soporte técnico</a></li>
+            <li><a href="index.html#servicios">Redes y cableado</a></li>
+            <li><a href="index.html#servicios">Servidores</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Zenda</h4>
+          <ul>
+            <li><a href="#modulos">Módulos</a></li>
+            <li><a href="#preguntas">Preguntas frecuentes</a></li>
+            <li><a href="#" class="js-whatsapp-zenda" target="_blank" rel="noopener">Pide una demostración</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="#" class="js-whatsapp" target="_blank" rel="noopener">WhatsApp <span class="js-phone-text">809-519-7898</span></a></li>
+            <li class="js-email-li" hidden><a href="#" class="js-email"><span class="js-email-text"></span></a></li>
+            <li class="js-location-li"><span class="js-location-text">República Dominicana</span></li>
+            <li class="js-hours-li" hidden><span class="js-hours-text"></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> JR Software Technology. Todos los derechos reservados.</span>
+        <span>Hecho en República Dominicana</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="wa-float js-whatsapp-zenda" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 24 24"><use href="#i-wa"/></svg>
+  </a>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada">
+    <button class="lightbox__close" aria-label="Cerrar">×</button>
+    <img alt="">
+  </div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></symbol>
+  </svg>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
